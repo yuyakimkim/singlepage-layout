@@ -23,10 +23,7 @@ header {
     padding: 170px 30px 80px;
 }
 
-/* --------------------------------
- * site-title
- * -------------------------------- */
- .site-title-sub {
+.site-title-sub {
     margin: 0 0 30px;
     letter-spacing: 1px;
     font-size: 2.2rem;
@@ -46,4 +43,10 @@ header {
 .site-title {
     margin: 50px 0 40px;
     font-size: 7.6rem;
+}
+
+.site-description {
+    margin: 50px;
+    color: #888;
+    font-size: 1.6rem;
 }
