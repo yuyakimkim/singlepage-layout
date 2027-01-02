@@ -303,5 +303,8 @@ header {
         margin-top: 35px;
         font-size: 3.5rem;
     }
+    .site-description {
+        font-size: 1.4rem;
+    }
 
 }
