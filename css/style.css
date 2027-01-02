@@ -282,8 +282,14 @@ header {
  * smart phone
  * -------------------------------- */
 @media (max-width: 768px) {
-    
+
+    .button:hover {
+        opacity: 1;
+    }
     /* --- header --- */
+    .header {
+        padding-top: 60px;
+    }
     .site-title-sub {
         font-size: 1.7rem;
     }
@@ -292,6 +298,10 @@ header {
         display: block;
         width: 80%;
         margin: 10px auto;
+    }
+    .site-title {
+        margin-top: 35px;
+        font-size: 5rem;
     }
 
 }
