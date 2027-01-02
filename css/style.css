@@ -279,8 +279,16 @@ header {
 }
 
 /* --------------------------------
- * footer
+ * smart phone
  * -------------------------------- */
- @media (max-width: 768px) {
+@media (max-width: 768px) {
     
- }
+    /* --- header --- */
+    .site-title-sub::before,
+    .site-title::after {
+        display: block;
+        width: 80%;
+        margin: 10px auto;
+    }
+    
+}
